@@ -1,0 +1,87 @@
+{
+ "generado": "2026-12-19T15:04:53+00:00",
+ "hoy": "2026-12-19",
+ "total": 5042,
+ "fuentes": {
+  "BOE": {
+   "racha_errores": 0,
+   "silencio": 0,
+   "hueco_habitual": 0,
+   "ultimo_con_datos": "2026-12-19",
+   "publicaciones": 384,
+   "convocatorias": 299,
+   "sin_nombre": 0.05,
+   "sin_tipo": 0.0,
+   "con_fecha_cierre": 0.85
+  },
+  "DOGV": {
+   "racha_errores": 0,
+   "silencio": 0,
+   "hueco_habitual": 0,
+   "ultimo_con_datos": "2026-12-18",
+   "publicaciones": 128,
+   "convocatorias": 66,
+   "sin_nombre": 0.09,
+   "sin_tipo": 0.1,
+   "con_fecha_cierre": 0.14
+  },
+  "BOPV": {
+   "racha_errores": 0,
+   "silencio": 0,
+   "hueco_habitual": 0,
+   "ultimo_con_datos": "2026-12-18",
+   "publicaciones": 91,
+   "convocatorias": 33,
+   "sin_nombre": 0.0,
+   "sin_tipo": 0.19,
+   "con_fecha_cierre": 0.0
+  },
+  "BOPA": {
+   "racha_errores": 0,
+   "silencio": 0,
+   "hueco_habitual": 0,
+   "ultimo_con_datos": "2026-12-18",
+   "publicaciones": 80,
+   "convocatorias": 16,
+   "sin_nombre": 0.12,
+   "sin_tipo": 0.2,
+   "con_fecha_cierre": 0.0
+  },
+  "BOPC": {
+   "racha_errores": 0,
+   "silencio": 0,
+   "hueco_habitual": 1,
+   "ultimo_con_datos": "2026-12-19",
+   "publicaciones": 25,
+   "convocatorias": 7,
+   "sin_nombre": 0.0,
+   "sin_tipo": 0.24,
+   "con_fecha_cierre": 0.0
+  },
+  "BOCM": {
+   "racha_errores": 0,
+   "silencio": 0,
+   "hueco_habitual": 1,
+   "ultimo_con_datos": "2026-12-18",
+   "publicaciones": 230,
+   "convocatorias": 63,
+   "sin_nombre": 0.1,
+   "sin_tipo": 0.05,
+   "con_fecha_cierre": 0.03
+  },
+  "BOJA": {
+   "racha_errores": 0,
+   "silencio": 0,
+   "hueco_habitual": 1,
+   "ultimo_con_datos": "2026-12-18",
+   "publicaciones": 101,
+   "convocatorias": 25,
+   "sin_nombre": 0.08,
+   "sin_tipo": 0.07,
+   "con_fecha_cierre": 0.48
+  }
+ },
+ "alertas": [],
+ "nuevas": [],
+ "resueltas": []
+}
