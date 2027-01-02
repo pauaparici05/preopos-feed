@@ -1,0 +1,82 @@
+{
+ "generado": "2027-01-02T06:24:10+00:00",
+ "hoy": "2027-01-02",
+ "total": 4575,
+ "fuentes": {
+  "BOE": {
+   "racha_errores": 0,
+   "silencio": 0,
+   "hueco_habitual": 0,
+   "ultimo_con_datos": "2027-01-01",
+   "publicaciones": 387,
+   "convocatorias": 332,
+   "sin_nombre": 0.05,
+   "sin_tipo": 0.01,
+   "con_fecha_cierre": 0.77
+  },
+  "DOGV": {
+   "racha_errores": 0,
+   "silencio": 0,
+   "hueco_habitual": 0,
+   "ultimo_con_datos": "2026-12-31",
+   "publicaciones": 100,
+   "convocatorias": 55,
+   "sin_nombre": 0.13,
+   "sin_tipo": 0.15,
+   "con_fecha_cierre": 0.15
+  },
+  "BOPV": {
+   "racha_errores": 0,
+   "silencio": 0,
+   "hueco_habitual": 0,
+   "ultimo_con_datos": "2026-12-31",
+   "publicaciones": 122,
+   "convocatorias": 47,
+   "sin_nombre": 0.04,
+   "sin_tipo": 0.14,
+   "con_fecha_cierre": 0.0
+  },
+  "BOPC": {
+   "racha_errores": 0,
+   "silencio": 0,
+   "hueco_habitual": 3,
+   "ultimo_con_datos": "2027-01-02",
+   "publicaciones": 19,
+   "convocatorias": 4,
+   "sin_nombre": 0.5,
+   "sin_tipo": 0.37,
+   "con_fecha_cierre": 0.0
+  },
+  "BOCM": {
+   "racha_errores": 0,
+   "silencio": 0,
+   "hueco_habitual": 1,
+   "ultimo_con_datos": "2026-12-31",
+   "publicaciones": 172,
+   "convocatorias": 50,
+   "sin_nombre": 0.18,
+   "sin_tipo": 0.07,
+   "con_fecha_cierre": 0.02
+  },
+  "BOJA": {
+   "racha_errores": 5,
+   "silencio": 0,
+   "hueco_habitual": 1,
+   "ultimo_con_datos": "2026-12-31",
+   "publicaciones": 78,
+   "convocatorias": 30,
+   "sin_nombre": 0.13,
+   "sin_tipo": 0.15,
+   "con_fecha_cierre": 0.1
+  }
+ },
+ "alertas": [
+  {
+   "clave": "BOJA:errores",
+   "fuente": "BOJA",
+   "texto": "BOJA falla en 5 ejecuciones seguidas. Último error: BOJA: BOJA: sin calendario"
+  }
+ ],
+ "nuevas": [],
+ "resueltas": []
+}
